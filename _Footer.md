@@ -1,1 +1,1 @@
-![cover](docs/images/cover.png)
+![cover](https://github.com/aleglutz/MemoActStudio/blob/main/docs/images/cover.png)
